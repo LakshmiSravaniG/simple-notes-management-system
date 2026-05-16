@@ -1,0 +1,35 @@
+{% extends "dashboard.html" %}
+
+{% block addcss %}
+<link rel="stylesheet" href="{{url_for('static',filename='addnotes.css')}}" />
+{% endblock %}
+
+{% block content %}
+
+<div class="addnotes-container">
+
+    <div class="box">
+
+        <h2>Update Notes</h2>
+
+        <form method="POST">
+
+            <label>Title</label>
+
+            <textarea type="text" name="title">{{stored_notesdata[1]}}</textarea>
+
+            <label>Description</label>
+
+            <textarea name="description">{{stored_notesdata[2]}}</textarea>
+
+            <button type="submit">
+                Save Note
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

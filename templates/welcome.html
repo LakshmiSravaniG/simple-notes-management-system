@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+
+    <!-- <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100%;
+
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/012/209/137/small_2x/paper-note-frame-on-memphis-blue-background-vector.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.2);
+
+            padding: 40px;
+            border-radius: 15px;
+
+            backdrop-filter: blur(5px);
+
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: white;
+            font-size: 35px;
+
+            margin-bottom: 30px;
+
+            background-color: #008c9e;
+
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        button {
+            width: 180px;
+            padding: 12px;
+
+            border: none;
+            border-radius: 8px;
+
+            background-color: #00bcd4;
+            color: white;
+
+            font-size: 16px;
+
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #008c9e;
+            transform: scale(1.05);
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style> -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: 'Segoe UI', sans-serif;
+
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                url("https://static.vecteezy.com/system/resources/thumbnails/012/209/137/small_2x/paper-note-frame-on-memphis-blue-background-vector.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+            text-align: center;
+
+            width: 350px;
+
+            padding: 45px;
+
+            border-radius: 25px;
+
+            background: rgba(255, 255, 255, 0.12);
+
+            backdrop-filter: blur(12px);
+
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+
+            animation: fadeIn 0.7s ease;
+        }
+
+        h2 {
+            color: white;
+
+            font-size: 38px;
+
+            margin-bottom: 35px;
+
+            letter-spacing: 1px;
+        }
+
+        button {
+            width: 200px;
+
+            padding: 14px;
+
+            border: none;
+            border-radius: 14px;
+
+            background: linear-gradient(to right, #00bcd4, #008c9e);
+
+            color: white;
+
+            font-size: 16px;
+            font-weight: 600;
+
+            cursor: pointer;
+
+            transition: 0.35s;
+        }
+
+        button:hover {
+            transform: translateY(-4px) scale(1.03);
+
+            box-shadow: 0 8px 20px rgba(0, 188, 212, 0.4);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        @keyframes fadeIn {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Welcome</h2>
+
+        <a href="{{url_for('register')}}">
+            <button>Register</button>
+        </a>
+
+        <br><br>
+
+
+        <a href="{{url_for('login')}}"><button>Login</button></a>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+{% extends "dashboard.html" %}
+
+{% block addcss %}
+<link rel="stylesheet" href="{{url_for('static',filename='addnotes.css')}}" />
+{% endblock %}
+
+{% block content %}
+
+<div class="addnotes-container">
+
+    <div class="box">
+
+        <h2>Upload File</h2>
+
+        <form method="post" enctype="multipart/form-data">
+
+            <label>Fileupload</label>
+
+            <input type="file" name="filedata" placeholder="upload file" required>
+
+
+
+            <button type="submit">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}
