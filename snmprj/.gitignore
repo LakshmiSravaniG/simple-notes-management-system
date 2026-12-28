@@ -1,5 +1,0 @@
-snmprj/
-flask_session/
-__pycache__/
-*.pyc
-.env
