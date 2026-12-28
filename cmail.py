@@ -4,7 +4,7 @@ from email.message import EmailMessage
 
 def sendmail(to, subject, body):
     server = smtplib.SMTP_SSL('smtp.gmail.com', 465)
-    server.login('lsravanig@gmail.com', 'iuqx drvv hbpy hlbh')
+    server.login('lsravanig@gmail.com', 'poho dodm qftl zdpl')
     msg = EmailMessage()
     msg['FROM'] = 'lsravanig@gmail.com'
     msg['SUBJECT'] = subject

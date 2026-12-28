@@ -74,7 +74,7 @@ def otpverification(serverdata):
                 return redirect(url_for('login'))
             else:
                 flash('otp was wrong')
-                return redirect(url_for('otpverification', serverotp=serverdata))
+                return redirect(url_for('otpverification', serverdata=serverdata))
         return render_template('otp.html')
 
 
