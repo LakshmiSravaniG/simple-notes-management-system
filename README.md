@@ -283,10 +283,14 @@ Users can search notes based on:
 ![Home](screenshot/home.png)
 
 ---
+
+
 ## Register Page
 
 
 ![Register](screenshot/register.png)
+
+---
 
 
 ## Login Page
@@ -294,11 +298,14 @@ Users can search notes based on:
 
 ![Login](screenshot/login.png)
 
+---
 
 ## Dashboard
 
 
 ![Dashboard](screenshot/dashboard.png)
+
+---
 
 
 ## Notes Management
@@ -306,7 +313,12 @@ Users can search notes based on:
 
 ![Notes](screenshot/addnotes.png)
 
+
 ![Notes](screenshot/viewnotes.png)
+
+
+---
+
 
 ## File Management
 
