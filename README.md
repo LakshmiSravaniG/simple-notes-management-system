@@ -279,44 +279,41 @@ Users can search notes based on:
 
 ## Home page
 
-```
+
 ![Home](screenshot/home.png)
 
-```
 
 ## Register Page
 
-```
-![Register](screenshot/register.png)
 
-```
+![Register](screenshot/register.png)
 
 
 ## Login Page
 
-```
+
 ![Login](screenshot/login.png)
-```
+
 
 ## Dashboard
 
-```
+
 ![Dashboard](screenshot/dashboard.png)
-```
+
 
 ## Notes Management
 
-```
+
 ![Notes](screenshot/addnotes.png)
 
 ![Notes](screenshot/viewnotes.png)
-```
+
 ## File Management
-```
+
 ![Files](screenshot/uploadfile.png)
 
 ![File](screenshot/viewfiles.png)
-```
+
 
 ---
 
