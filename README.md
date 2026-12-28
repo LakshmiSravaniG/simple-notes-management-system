@@ -282,7 +282,7 @@ Users can search notes based on:
 
 ![Home](screenshot/home.png)
 
-
+---
 ## Register Page
 
 
