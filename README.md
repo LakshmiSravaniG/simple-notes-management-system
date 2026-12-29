@@ -329,56 +329,209 @@ Users can search notes based on:
 
 ---
 
-# 6. Scope of Improvements
+## 6. Project Structure
 
-Future improvements planned:
+```text
+simple-notes-management-system
+│
+├── snmprj/
+│
+├── static/
+│
+├── templates/
+│
+├── screenshot/
+│
+├── app.py
+├── cmail.py
+├── otp.py
+├── stoken.py
+│
+├── data.sql
+├── requirements.txt
+├── Procfile
+├── .gitignore
+└── README.md
+```
 
-## Security Enhancements
+### Important Files
+
+| File | Purpose |
+|---|---|
+| app.py | Main Flask application and routes |
+| cmail.py | Email-related functionality |
+| otp.py | OTP-related functionality |
+| stoken.py | Token-related functionality |
+| data.sql | SQL database script |
+| requirements.txt | Python dependencies |
+| Procfile | Deployment process configuration |
+
+## 7. Installation and Setup
+
+### Prerequisites
+
+- Python 3.x
+- MySQL Server
+- MySQL Workbench (Optional)
+- Git
+- Visual Studio Code
+- Web Browser
+
+### Clone Repository
+
+```bash
+git clone https://github.com/LakshmiSravaniG/simple-notes-management-system.git
+```
+
+### Navigate to Project Directory
+
+```bash
+cd simple-notes-management-system
+```
+
+### Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Activate Virtual Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Configure Database
+
+1. Start the MySQL server.
+2. Create the required database.
+3. Import the provided `data.sql` file.
+4. Configure the database connection details according to the application configuration.
+
+### Configure Email Settings
+
+Configure the required SMTP email credentials for OTP verification and password reset functionality.
+
+### Run Application
+
+```bash
+python app.py
+```
+
+Open the browser and access:
+
+```text
+http://127.0.0.1:5000/
+```
+
+The application runs in the local development environment.
+
+## 8. Technologies and Concepts Used
+
+The following technologies and programming concepts were used while developing the application:
+
+- Python Programming
+- Flask Framework
+- Flask Routing
+- HTTP Request Handling
+- HTML and CSS
+- Jinja2 Template Rendering
+- MySQL Database Connectivity
+- SQL Queries
+- CRUD Operations
+- Session Management
+- OTP-Based Email Verification
+- SMTP Email Integration
+- File Handling
+- Search Functionality
+- Excel Data Export
+- Token-Based Password Reset
+
+## 9. Security
+
+The application includes authentication and session-based access control.
+
+### Implemented Security-Related Functionality
+
+- OTP-based email verification
+- Login validation
+- Session-based authentication
+- Password reset through email verification
+- Token-based password reset functionality
+
+### Future Security Enhancements
 
 - Password hashing using bcrypt
 - JWT authentication
 - Role-based access control
 
+## 10. Running the Application Locally
 
-## Performance Improvements
+The Simple Notes Management System is currently designed to run in a local development environment.
 
-- Database indexing
-- Pagination
-- Advanced search filters
+After completing the installation and database configuration, start the Flask application:
 
+```bash
+python app.py
+```
 
-## Storage Improvements
+Access the application through:
 
-- AWS S3 integration
-- Cloud database deployment
+```text
+http://127.0.0.1:5000/
+```
 
+Users can access the application through their local browser.
 
-## User Interface Improvements
+## 11. Scope of Improvements
 
-- Rich text editor
-- Dark/light theme
-- User profile management
-- Mobile application
+### Security Enhancements
+- Implement password hashing using bcrypt.
+- Introduce JWT authentication.
+- Add role-based access control.
 
+### Performance Improvements
+- Implement database indexing.
+- Add pagination.
+- Improve search filters.
 
-## Deployment Improvements
+### Storage Improvements
+- Integrate AWS S3 for file storage.
+- Use cloud database services.
 
-- Docker support
-- CI/CD pipeline
-- Cloud deployment using AWS/Azure
+### User Interface Improvements
+- Add a rich text editor.
+- Introduce dark and light themes.
+- Add user profile management.
+- Develop a mobile application.
 
+### Deployment Improvements
+- Deploy the application using AWS or Azure.
+- Introduce Docker integration.
+- Implement CI/CD pipelines.
 
----
+## 12. Conclusion
 
-# Conclusion
+The Simple Notes Management System demonstrates full-stack web application development using Python Flask and MySQL.
 
-The **Simple Notes Management System** demonstrates complete full-stack development using Flask and MySQL.
+The project provides practical experience in user authentication, database management, CRUD operations, email verification, file handling, and Excel data export.
 
-The project covers authentication, database management, CRUD operations, email verification, file handling, and Excel export functionality, providing a complete solution for personal note and file management.
+It helped develop an understanding of how frontend, backend, and database technologies work together to build a functional web application.
 
----
-
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Lakshmi Sravani G**
 
+GitHub: https://github.com/LakshmiSravaniG
+
+## 📄 License
+
+This project is created for learning and portfolio purposes.
